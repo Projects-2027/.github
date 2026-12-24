@@ -8,8 +8,7 @@
   <strong>Building useful products, one idea at a time.</strong>
 </p>
 
-Projects 2027 is an early-stage startup turning practical ideas into thoughtful digital products. We focus on creating useful, approachable software and growing each product with care.
-
+An early-stage, closed-source startup turning practical ideas into thoughtful digital products. While our core apps are proprietary, we share select internal tools and utilities from our development workflow here.
 
 ## Find us
 
